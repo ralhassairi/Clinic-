@@ -24,6 +24,16 @@ public class ClinicDoctor extends ClinicPerson {
     }public String getDocSpcl() {
         return docSpcl;
     }
-    
+     public  void displayInfo()
+    {
+        System.out.println("Doctor ID: " + getId());
+        System.out.println("Name: " + getName());
+        System.out.println("Phone Number: " + getPhoneNumber());
+        System.out.println("Email: " + getEmail());
+        System.out.println("Date of Birth: " + getDateOfBirth());
+        System.out.println("Specialization: " + docSpcl);
+        System.out.println("Status: " + docStatus);
+
+    }
     
 }
