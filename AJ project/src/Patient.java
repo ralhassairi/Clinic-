@@ -47,9 +47,7 @@ public class Patient extends ClinicPerson implements Comparable<Patient> {
    public void setBloodType(String bloodType) {
        this.bloodType = bloodType;
    }
-   public void setFileNumber(String file_number) {
-       this.file_number = file_number;
-   }
+  
    public void setEmergencyContact(String emergencyContact) {
        this.emergencyContact = emergencyContact;
    }
